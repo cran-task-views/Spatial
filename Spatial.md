@@ -3,7 +3,7 @@ name: Spatial
 topic: Analysis of Spatial Data
 maintainer: Roger Bivand, Jakub Nowosad, Krzysztof Dyba
 email: Roger.Bivand@nhh.no, nowosad.jakub@gmail.com, krzysztof.dyba@amu.edu.pl
-version: 2026-11-14
+version: 2026-12-05
 source: https://github.com/cran-task-views/Spatial/
 ---
 
@@ -490,7 +490,7 @@ Handling spatial data
     API (<https://dataspace.copernicus.eu/analyse/apis/sentinel-hub>), mainly for searching
     the catalogue of available data from Copernicus Sentinel missions and obtaining the
     images for the area of interest based on selected spectral bands.
--   The `r pkg("rsat")` is designed for automatically downloading, pre-processing, and
+-   The `r github("ropensci/rsat")` package is designed for automatically downloading, pre-processing, and
     managing time series of satellite imagery from multiple platforms (i.e., Landsat,
     Sentinel and MODIS). 
 -   `r pkg("rgee")` is an [Earth Engine](https://earthengine.google.com/) 
