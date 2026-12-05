@@ -337,7 +337,7 @@ dealing with open standard formats or proprietary formats.
     and administrative divisions of Chile.
 -   `r pkg("geobr")` provides access to official spatial data sets of
     Brazil for multiple geographies and years.
--   `r pkg("geouy")` loads and processes geographic information for Uruguay.
+-   `r github("Richard-Detomasi/geouy")` loads and processes geographic information for Uruguay.
 -   `r pkg("RCzechia")` downloads spatial boundary files of administrative regions
     and other spatial objects of the Czech Republic.
 -   `r pkg("rgugik")` supports searching for and retrieving data from the Polish Head
@@ -980,6 +980,8 @@ They include:
     single environment. It also provides several visualization
     functions, e.g. to show all labeled patches or the core area of all
     patches.
+-   `r pkg("sptrends")` provides spatiotemporal trend inference for gridded
+    environmental data.
 -   `r pkg("waywiser")` supports multiscale model assessment.
 -   `r pkg("dismo")` provides functions for species distribution modelling.
 
