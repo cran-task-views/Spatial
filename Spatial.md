@@ -208,15 +208,12 @@ possible data source drivers. If other drivers are needed, you need to either
 use other conversion utilities or install these packages from the source against
 a version of GDAL with the required drivers.
 
-In the past, `r rforge("rgdal")` and `r pkg("raster")` (through `r rforge("rgdal")`) 
-were recommended for reading and writing of spatial data in R.
-However, due to [the retirement of rgdal on 16 October 2023](https://stat.ethz.ch/pipermail/r-sig-geo/2023-October/029350.html)
+Due to [the retirement of rgdal on 16 October 2023](https://stat.ethz.ch/pipermail/r-sig-geo/2023-October/029350.html)
 new projects should not use it, and existing projects should implement migration
-to the packages mentioned in the previous paragraph. In addition, `r rforge("rgeos")` 
-and `r rforge("maptools")` were archived at the same time. Further details and links 
+to the packages mentioned in the previous paragraph. In addition, packages with R-forge repositories: rgdal, rgeos and maptools were archived at the same time. As R-forge is retired, source packages remain available from CRAN mirror archives. Further details and links 
 may be found in [project reports](https://r-spatial.github.io/evolution/) on the evolution
 project. Since October 2023, `r pkg("sp")` has used methods
-from `r pkg("sf")` in place of those from `r rforge("rgdal")` for projection 
+from `r pkg("sf")` in place of those from rgdal for projection 
 and access to the underlying definitions of coordinate reference systems.
 
 ### Reading and writing spatial data - data formats
@@ -767,7 +764,7 @@ calculated rates that are comparable both in terms of levels and uncertainty.
 -   `r pkg("DCluster", priority = "core")` is a package for the
     detection of spatial clusters of diseases. It is complemented by
     `r pkg("DClusterm")` for model-based cluster detection, and by 
-    `r github("tkhrotn/rflexscan")` and `r pkg("FlexScan")`, two implementations
+    `r pkg("rflexscan")` and `r pkg("FlexScan")`, two implementations
     of flexible scan statistics.
 -   `r pkg("DCluster")` extends and depends on the
     `r pkg("spdep", priority = "core")` package, which provides
@@ -893,6 +890,10 @@ Task View.
 -   When using the generalized method of moments (GMM), `r pkg("sphet")` can be used
     to accommodate both autocorrelation and heteroskedasticity, also with 
     instrumental variables. 
+-   The `r pkg("hspm")` package provides methods for estimating a general 
+    spatial regimes model with additional endogenous variables, specified 
+    in terms of a spatial lag of the dependent variable, the spatially 
+    lagged regressors, and, potentially, a spatially autocorrelated error term.
 -   The `r pkg("splm")` package provides methods for fitting spatial
     panel data by maximum likelihood and GM. 
 -   The `r pkg("spsur")` package provides functions to test and estimate 
@@ -909,6 +910,9 @@ Task View.
 -   The `r pkg("ProbitSpatial")` package provides methods for
     fitting Binomial spatial probit models to larger data sets; spatial
     autoregressive (SAR) and spatial error (SEM) probit models are included.
+-   The `r pkg("spldv")` package estimates spatial autoregressive models
+    for binary dependent variables using GMM estimators; it also allows
+    for either Probit or Logit models and computes the average marginal effects.
 -   The `r pkg("starma")` package provides functions to
     identify, estimate and diagnose a Space-Time AutoRegressive Moving
     Average (STARMA) model.
@@ -965,8 +969,8 @@ They include:
 -   The `r pkg("SpatialPosition")` package computes spatial position
     models: Stewart potentials, Reilly catchment areas, Huff catchment
     areas.
-<!-- -   The `r github("ArturoTorres/Watersheds")` package provides methods for -->
-    <!-- watersheds aggregation and spatial drainage network analysis. -->
+-   The `r pkg("Watersheds")` package provides methods for
+    watersheds aggregation and spatial drainage network analysis.
 -   The `r pkg("ngspatial")` package provides tools for
     analyzing spatial data, especially non-Gaussian areal data. It
     supports the sparse spatial generalized linear mixed model of Hughes
