@@ -410,7 +410,7 @@ Handling spatial data
     algorithms via API bindings. When built against GDAL >= 3.11.3, bindings to
     GDAL's unified CLI framework provide access to CLI algorithms and GDAL
     facilities for pipeline processing (see
-    [Using gdal CLI algorithms from R](https://usdaforestservice.github.io/gdalraster/articles/use-gdal-cli-from-r.html)).
+    [Using gdal CLI algorithms from R](https://firelab.github.io/gdalraster/articles/use-gdal-cli-from-r.html)).
 -   The `r pkg("geos")` package provides bindings to the GEOS library, based on
     `r pkg("libgeos")`; the latter bundles a frozen copy of GEOS, and does not
     link to system versions, which may possibly be different versions of GEOS.
