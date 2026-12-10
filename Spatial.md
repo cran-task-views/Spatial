@@ -195,7 +195,7 @@ vector or raster, and both models have many of their own file formats.
 [GDAL (Geospatial Data Abstraction Library)](https://gdal.org/) is a (non-R)
 library that provides a unified way to read and write hundreds of 
 spatial data formats. Formats supported by GDAL include both OGC standard 
-data formats (e.g., GeoPackage) and proprietary formats (e.g., ESRI Shapefile).
+data formats (e.g., GeoPackage) and proprietary formats (e.g., Esri Shapefile).
 GDAL is used by a large number of GIS software and also many R packages,
 such as `r pkg("sf")`, `r pkg("terra")`, and `r pkg("vapour")`, and the
 `r pkg("gdalraster")` package explicitly implements the GDAL [Raster](https://gdal.org/en/stable/user/raster_data_model.html)
@@ -249,10 +249,12 @@ dealing with open standard formats or proprietary formats.
 
 *Proprietary Data Formats*
 
--   *ESRI formats:* Many spatial datasets saved in ESRI file formats
+-   *Esri formats:* Many spatial datasets saved in Esri file formats
     can be read with GDAL, and thus also with `r pkg("sf")`, 
     `r pkg("terra")`, and `r pkg("vapour")`. Additionally, 
-    `r pkg("shapefiles")` reads and writes ESRI ArcGIS/ArcView shapefiles.
+    `r pkg("shapefiles")` reads and writes Esri ArcGIS/ArcView shapefiles.
+    `r pkg("arcgisutils")` reads and writes Esri JSON, and `r pkg("arcpbf")`
+    reads Esri protocol buffer (PBF) feature collections.
     Additionally, `r pkg("maps")` (with `r pkg("mapdata")` and
     `r pkg("mapproj")`) provides a legacy tool to access to the same kinds
     of geographical databases as S.
@@ -281,7 +283,7 @@ dealing with open standard formats or proprietary formats.
 -   *WhiteboxTools:* `r pkg("whitebox")` is an R frontend for 
     the WhiteboxTools software.
 -   *ArcGIS:* `r pkg("RPyGeo")` is a wrapper for Python access 
-    to the ArcGIS GeoProcessor. The ESRI company also offers their 
+    to the ArcGIS GeoProcessor. The Esri company also offers their 
     own package (`r github("R-ArcGIS/r-bridge")`) that allows transferring data
     from ArcGIS to R.
 -   *DuckDB*: `r pkg("duckspatial")` provides functions
@@ -371,6 +373,21 @@ in support of spatial data management. Here follows a first tentative
 -   `r pkg("geonapi")` provides an interface to the 
     [GeoNetwork](https://geonetwork-opensource.org/) legacy API, 
     an open source catalogue for managing geographic metadata. 
+-   `r pkg("arcgislayers")` provides read and write access to Esri feature
+    services and image services. Users can read public data from ArcGIS Hub
+    sites, the ArcGIS Living Atlas of the World and other public sources, or
+    work with their own private data in ArcGIS Online, ArcGIS Enterprise or
+    ArcGIS Location Platform.
+-   `r pkg("arcgisutils")` provides developer-oriented building blocks for
+    R packages that work with ArcGIS location services. It handles
+    authentication, Esri JSON construction and parsing, portal content and
+    user management, ArcGIS Data Pipelines orchestration, and calls to
+    hosted geoprocessing services.
+-   `r pkg("arcgisgeocode")` provides free access to the Esri World Geocoder
+    as well as acts as an interface to any hosted geocoding services.
+-   `r pkg("arcgisrouting")` provides an interface to the ArcGIS Routing
+    services for routing, service areas, origin-destination cost matrices,
+    vehicle routing and snapping GPS tracks to roads.
 
 Handling spatial data
 ---------------------
